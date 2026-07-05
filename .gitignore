@@ -4,8 +4,6 @@
 /dist
 
 #environment variables
-.env
-.env.local
 
 
 /.env.example
@@ -13,3 +11,7 @@
 
 # Ignore all .env files except for .env.example
 /logs
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
